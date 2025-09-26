@@ -10,7 +10,7 @@
 
 <hr/>
 
-# EN-US | Account Manager Project using MVC architecture
+# EN-US | Account Management System using MVC
 
 <p>This project was developed for the purpose of studying the MVC architecture.</p>
 
